@@ -1,0 +1,122 @@
+.raiz {
+    -fx-background-color: #0a0f0a;
+}
+
+.titulo {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #39ff14;
+    -fx-effect: dropshadow(gaussian, #39ff14, 14, 0.4, 0, 0);
+}
+
+.terminal {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 15px;
+    -fx-text-fill: #39ff14;
+}
+
+.terminal-fraco {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 13px;
+    -fx-text-fill: #1f7a0c;
+}
+
+/* ---------- etapa 8: telas do jogo ---------- */
+
+.titulo-derrota {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 34px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ff3b3b;
+    -fx-effect: dropshadow(gaussian, #ff3b3b, 14, 0.4, 0, 0);
+}
+
+.codigo-sala {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #00e5ff;
+}
+
+.contagem {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 44px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #39ff14;
+    -fx-effect: dropshadow(gaussian, #39ff14, 12, 0.4, 0, 0);
+}
+
+.rodape {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 12px;
+    -fx-text-fill: #1f7a0c;
+}
+
+.botao {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 14px;
+    -fx-text-fill: #39ff14;
+    -fx-background-color: #0f1f0f;
+    -fx-border-color: #39ff14;
+    -fx-border-width: 1;
+    -fx-cursor: hand;
+    -fx-padding: 8 18 8 18;
+}
+
+.botao:hover {
+    -fx-background-color: #153015;
+}
+
+.botao:disabled {
+    -fx-text-fill: #1f7a0c;
+    -fx-border-color: #1f7a0c;
+    -fx-opacity: 1;
+}
+
+.campo {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 16px;
+    -fx-text-fill: #39ff14;
+    -fx-prompt-text-fill: #1f7a0c;
+    -fx-background-color: #0f1f0f;
+    -fx-border-color: #1f7a0c;
+    -fx-border-width: 1;
+    -fx-highlight-fill: #1f7a0c;
+    -fx-highlight-text-fill: #39ff14;
+}
+
+.campo:focused {
+    -fx-border-color: #39ff14;
+}
+
+.campo-erro, .campo-erro:focused {
+    -fx-border-color: #ff3b3b;
+    -fx-text-fill: #ff3b3b;
+}
+
+.texto-corrida {
+    -fx-background-color: #0f1f0f;
+    -fx-padding: 16;
+    -fx-border-color: #1f7a0c;
+}
+
+.txt-certo, .txt-erro, .txt-resto {
+    -fx-font-family: "Monospaced";
+    -fx-font-size: 20px;
+}
+
+.txt-certo { -fx-fill: #39ff14; }
+.txt-erro { -fx-fill: #ff3b3b; -fx-underline: true; }
+.txt-resto { -fx-fill: #3d6b36; }
+
+.barra {
+    -fx-pref-height: 14;
+    -fx-accent: #39ff14;
+    -fx-control-inner-background: #0f1f0f;
+    -fx-text-box-border: #1f7a0c;
+}
+
+.barra-adversario {
+    -fx-accent: #00e5ff;
+}

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>hackrace</groupId>
+    <artifactId>hackrace</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <name>HackRace</name>
+    <description>Corrida de digitação multiplayer com tema hacker (projeto de Redes)</description>
+
+    <properties>
+        <maven.compiler.release>21</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <javafx.version>21.0.5</javafx.version>
+
+        <!-- Classe executada por "mvn exec:java". Troque na linha de comando com
+             -Dexec.mainClass=hackrace.cliente.ClienteConsole -->
+        <exec.mainClass>hackrace.servidor.Servidor</exec.mainClass>
+    </properties>
+
+    <dependencies>
+        <!-- JavaFX não vem mais dentro do JDK (desde o Java 11): precisa ser dependência -->
+        <dependency>
+            <groupId>org.openjfx</groupId>
+            <artifactId>javafx-controls</artifactId>
+            <version>${javafx.version}</version>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+            </plugin>
+
+            <!-- mvn javafx:run  -> abre a janela JavaFX -->
+            <plugin>
+                <groupId>org.openjfx</groupId>
+                <artifactId>javafx-maven-plugin</artifactId>
+                <version>0.0.8</version>
+                <configuration>
+                    <mainClass>hackrace.cliente.Launcher</mainClass>
+                </configuration>
+            </plugin>
+
+            <!-- mvn exec:java  -> roda servidor / cliente de console (sem JavaFX) -->
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.5.0</version>
+            </plugin>
+        </plugins>
+    </build>
+</project>
